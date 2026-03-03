@@ -1,5 +1,5 @@
 import type { Plugin } from 'vite'
-import { MagicString } from '@napi-rs/magic-string'
+import MagicString from 'magic-string'
 import minimatch from 'minimatch'
 import fs from 'fs'
 import FastGlob from 'fast-glob'
@@ -83,7 +83,7 @@ export default function plainText (match: Match | MatchFn, options?: PlainTextOp
 
         return {
           code: magicString.toString(),
-          map: magicString.generateMap({ file: sourcemap.file, source: sourcemap.sources[0], includeContent: true }).toMap(),
+          map: magicString.generateMap({ file: sourcemap.file, source: sourcemap.sources[0], includeContent: true }),
         }
       }
     },

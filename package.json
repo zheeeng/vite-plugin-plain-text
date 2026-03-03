@@ -34,7 +34,7 @@
     "vite": "^2.3.4"
   },
   "dependencies": {
-    "@napi-rs/magic-string": "^0.3.4",
+    "magic-string": "^0.30.0",
     "fast-glob": "^3.2.12",
     "minimatch": "^6.1.6"
   }
